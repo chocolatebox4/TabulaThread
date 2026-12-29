@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TabulaThread 設定</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <img class="brand-logo" src="icon48.png" alt="" width="42" height="42">
+        <div class="brand-text">
+          <div class="brand-title">
+            <h1>TabulaThread</h1>
+            <span class="version">v2.1.4</span>
+          </div>
+          <p class="brand-sub">初見脆 · 保持登入，只換掉首頁演算法</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="section-heading">
+        <h2>首頁模式</h2>
+        <span id="modeHint" class="mode-hint">切換後會自動重新整理</span>
+      </div>
+
+      <div class="modes" role="radiogroup" aria-label="首頁模式">
+        <label class="mode-card" for="modePure">
+          <input type="radio" name="mode" id="modePure" value="pure">
+          <span class="radio" aria-hidden="true"></span>
+          <span class="mode-copy">
+            <span class="mode-title">純淨模式 <em class="badge badge-mint">預設 · 全匿名</em></span>
+            <span class="mode-desc">匿名狀態取代「為你推薦」，覆蓋一層顯示，每次都是新內容。</span>
+          </span>
+        </label>
+
+        <label class="mode-card" for="modeOriginal">
+          <input type="radio" name="mode" id="modeOriginal" value="original">
+          <span class="radio" aria-hidden="true"></span>
+          <span class="mode-copy">
+            <span class="mode-title">個性模式 <em class="badge badge-gray">原版</em></span>
+            <span class="mode-desc">不改變，恢復 Threads 原版個人化推薦。</span>
+          </span>
+        </label>
+      </div>
+    </main>
+
+
+    <section class="status-section" aria-live="polite">
+      <div class="status-bar">
+        <span id="statusDot" class="status-dot idle" aria-hidden="true"></span>
+        <span id="statusText" class="status-text">正在讀取目前分頁…</span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="reloadButton" class="btn btn-primary" type="button">重新整理 Threads</button>
+      <a class="btn btn-ghost" href="https://github.com/tjsky/TabulaBili" target="_blank" rel="noopener noreferrer">參考專案</a>
+    </div>
+
+    <p class="privacy-note">登入、按讚與回覆照常；純淨流為不帶 Cookie 的公開請求。</p>
+
+    <footer class="footer">
+      <span>Architecture inspired by TabulaBili</span>
+      <span class="footer-sep">·</span>
+      <span>MIT License</span>
+    </footer>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
